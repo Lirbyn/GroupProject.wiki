@@ -21,6 +21,6 @@ I thought of a few objectives to help whoevers doing the GANT chart:
 - make the level/s
 - make the sprites
 - implement the mechanics  
-- level  
-- game over 
-- player
+     - level  
+     - game over 
+     - player
